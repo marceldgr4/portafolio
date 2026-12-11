@@ -18,6 +18,7 @@ const Contact = lazy(() => import("./Components/Contact/Contact").then(module =>
 const Transport = lazy(() => import("./Components/Trans/Transport").then(module => ({ default: module.Transport })));
 const PagError = lazy(() => import("./Components/PagError/PagError").then(module => ({ default: module.PagError })));
 const InvenProject = lazy(() => import("./Components/InvenProject/InvenProject").then(module => ({ default: module.InvenProject })));
+const CompraVentasJava = lazy(() => import("./Components/CompraVentasJava/CompraVentasJava").then(module => ({ default: module.CompraVentasJava })));
 const Cases = lazy(() => import("./Components/Cases/Cases").then(module => ({ default: module.Cases })));
 
 function App() {
@@ -76,6 +77,7 @@ function App() {
             {/* Rutas de proyectos individuales */}
             <Route path="/Transport" element={<Transport />} />
             <Route path="/InvenProject" element={<InvenProject />} />
+            <Route path="/CompraVentaJava" element={<CompraVentasJava />} />
             
             {/* Ruta 404 - debe ir al final */}
             <Route path="*" element={<PagError />} />

@@ -28,5 +28,15 @@
         "skills": ["Spring Boot 3.4", "PostgreSQL 16", "React 18", "Tailwind CSS", "Vite"],
         "demo": "https://ecommerce-dashboard-six-phi.vercel.app/login",
         "source": "https://github.com/marceldgr4/ecommerce-dashboard.git"
+    },
+
+    {
+        "id": "compra venta java",
+        "title": "Sistema de compra venta java",
+        "imageSrc": "proyect/compraventajava.png",
+        "description": "Aplicación de escritorio para administrar una casa de compraventa y empeños con Java 21 y Docker.",
+        "skills": ["Java 21", "Java Swing y FlatLaf", "PostgreSQL y SQL", "JDBC y HikariCP", "Maven", "Docker", "BCrypt","iText", "JUnit 5"],
+        "demo": "/CompraVentaJava",
+        "source": "https://github.com/marceldgr4/CompraVentasJava.git"
     }
 ]
