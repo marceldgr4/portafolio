@@ -22,6 +22,11 @@
     "category": "frontend"
   },
   {
+    "title": "Tailwindcss",
+    "imageSrc": "skills/tailwindcss.png",
+    "category": "frontend"
+  },
+  {
     "title": "Java",
     "imageSrc": "skills/Java.png",
     "category": "backend"
@@ -32,8 +37,8 @@
     "category": "backend"
   },
   {
-    "title": "PHP",
-    "imageSrc": "skills/PHP.png",
+    "title": "Docker",
+    "imageSrc": "skills/Docker.png",
     "category": "backend"
   },
   {
